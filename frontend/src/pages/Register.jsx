@@ -38,7 +38,7 @@ const Register = () => {
       if (error) {
         toast.error(error.message || 'Failed to create account');
       } else {
-        toast.success('Account created! Please check your email to verify.');
+        toast.success('Account created! Please login.');
         navigate('/login');
       }
     } catch (error) {
