@@ -46,25 +46,25 @@ This project is a user-friendly full-stack web application that allows users to 
 ## Snapshots
 
 ### Welcome Page
-![Welcome Page](/speech_to_text/screenshots/welcome_page.png) 
+![Welcome Page](/screenshots/welcome_page.png) 
 
 ### Login Page
-![Login Page](/speech_to_text/screenshots/Login_page.png) 
+![Login Page](/screenshots/Login_page.png) 
 
 ### Register Page
-![Register Page](/speech_to_text/screenshots/Register_page.png) 
+![Register Page](/screenshots/Register_page.png) 
 
 ### Audio Recorder
-![Audio recorder](/speech_to_text/screenshots/audio_recorder.png)
+![Audio recorder](/screenshots/audio_recorder.png)
 
 ### Transcribing the Audio
- ![Transcribing Audio](/speech_to_text/screenshots/record_audio_transcribbing.png) 
+ ![Transcribing Audio](/screenshots/record_audio_transcribbing.png) 
 
 ### Transcription History
- ![Transcription History](/speech_to_text/screenshots/Transcrib_history.png) 
+ ![Transcription History](/screenshots/Transcrib_history.png) 
 
 ### Dashboard
- ![Dashboard](/speech_to_text/screenshots/Dashboard.png) 
+ ![Dashboard](/screenshots/Dashboard.png) 
 
 ## Conclusion
 This project demonstrates a modern, full-stack approach to solving the problem of manual transcription. By integrating Deepgram's API, Supabase authentication, and a clean React frontend, the app delivers a seamless experience for converting speech to text. The platform is scalable, easy to use, and can be extended with more features in the future.
